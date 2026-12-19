@@ -8,12 +8,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35,12 +30,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -106,12 +96,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -133,12 +118,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -165,12 +145,12 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25,28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -207,12 +187,12 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25,28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -244,12 +224,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -271,12 +246,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -345,14 +315,14 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -387,14 +357,14 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -470,12 +440,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -497,12 +462,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -700,12 +660,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -727,12 +682,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -798,17 +748,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -830,17 +770,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -1131,12 +1061,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25-26 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "EN76",
@@ -1220,12 +1145,12 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25,27 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-24,26,28 XII"
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
@@ -1262,17 +1187,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -1380,12 +1295,12 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -1963,12 +1878,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -2078,12 +1988,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -2105,12 +2010,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -2567,12 +2467,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -2614,12 +2509,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -2749,12 +2639,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -2857,12 +2742,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -2884,12 +2764,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -2999,12 +2874,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -3026,12 +2896,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -3119,17 +2984,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -3151,17 +3006,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -3223,6 +3068,11 @@
             "model": "EN57AL",
             "jednostki": "1",
             "termin_surowy": "WKM 2 19-20 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         }
     ],
     "21055": [
@@ -3230,6 +3080,11 @@
             "model": "EN57AL",
             "jednostki": "1",
             "termin_surowy": "WKM 2 19-20 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         }
     ],
     "29373": [
@@ -3259,16 +3114,6 @@
             "model": "EN76",
             "jednostki": "2",
             "termin_surowy": "15-18,21 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 25-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24 XII"
         },
         {
             "model": "EN76",
@@ -3301,16 +3146,6 @@
             "model": "EN76",
             "jednostki": "2",
             "termin_surowy": "15-18,21 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 25-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24 XII"
         },
         {
             "model": "EN76",
@@ -3481,13 +3316,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -3523,13 +3358,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -4021,12 +3856,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -4229,17 +4059,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -4432,13 +4252,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -4474,13 +4294,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -4516,13 +4336,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -4558,13 +4378,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -4920,13 +4740,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -4962,13 +4782,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -5348,13 +5168,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -5390,13 +5210,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -5432,13 +5252,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24,26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,25,27-28\nXII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -5479,13 +5299,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24,26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,25,27-28\nXII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -5571,17 +5391,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -5623,17 +5433,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -5988,12 +5788,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -6015,12 +5810,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -6180,12 +5970,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6207,12 +5992,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6278,17 +6058,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6310,17 +6080,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6386,17 +6146,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6418,17 +6168,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6494,17 +6234,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6526,17 +6256,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6612,17 +6332,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -6644,17 +6354,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -6804,12 +6504,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -6831,12 +6526,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -7391,17 +7081,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -7443,17 +7123,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -7773,9 +7443,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "24 XII"
+        },
+        {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 22-24,28 XII"
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -7851,12 +7526,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -7944,12 +7614,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -7971,12 +7636,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -8130,12 +7790,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -8157,12 +7812,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -8272,17 +7922,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -8304,17 +7944,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -8341,12 +7971,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -8388,12 +8013,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -8430,12 +8050,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -8457,12 +8072,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -8528,12 +8138,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 25-26 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 24 XII"
+            "termin_surowy": "KM 2 24-26 XII"
         },
         {
             "model": "45WE",
@@ -8555,12 +8160,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 25-26 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 24 XII"
+            "termin_surowy": "KM 2 24-26 XII"
         },
         {
             "model": "45WE",
@@ -8674,18 +8274,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "1",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -8721,18 +8316,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "1",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -9037,14 +8627,14 @@
             "termin_surowy": "W1 2 21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23 XII"
+            "termin_surowy": "W1 1 22-23 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 28 XII"
+            "termin_surowy": "W1 2 28 XII"
         },
         {
             "model": "EN57AKM",
@@ -9128,14 +8718,9 @@
             "termin_surowy": "W1 1 20 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 26-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 25 XII"
+            "termin_surowy": "W1 1 25-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -9155,9 +8740,9 @@
             "termin_surowy": "W1 1 15-21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-28 XII"
+            "termin_surowy": "W1 1 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -9207,9 +8792,9 @@
             "termin_surowy": "W1 1 15-21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-28 XII"
+            "termin_surowy": "W1 1 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -9264,24 +8849,24 @@
             "termin_surowy": ", P, B, BS 1, 3, 2, 1 19-20 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,25,28 XII"
+            "termin_surowy": "W1 1 22-23,25,28 XII"
         },
         {
-            "model": "Wagony Piętrowe (Push-Pull)",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": ", P, B, BS 1, 3, 2, 1 24 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 26 XII"
+            "termin_surowy": "W1 1 26 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
             "termin_surowy": ", P, B, BS 1, 3, 2, 1 27 XII"
+        },
+        {
+            "model": "Wagony Piętrowe (Push-Pull)",
+            "jednostki": "1",
+            "termin_surowy": ", P, B, BS 1, 3, 2, 1 24 XII"
         },
         {
             "model": "EN57AKM",
@@ -9341,9 +8926,9 @@
             "termin_surowy": "W1 1 15-21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-28 XII"
+            "termin_surowy": "W1 1 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -9388,9 +8973,9 @@
             "termin_surowy": "W1 1 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,28 XII"
+            "termin_surowy": "W1 1 22-23,28 XII"
         },
         {
             "model": "EN57AKM",
@@ -9425,9 +9010,9 @@
             "termin_surowy": "W1 1 15-21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-28 XII"
+            "termin_surowy": "W1 1 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -9482,9 +9067,9 @@
             "termin_surowy": "W1 1 15-18 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,28 XII"
+            "termin_surowy": "W1 1 22-23,28 XII"
         },
         {
             "model": "EN57AKM",
@@ -9561,9 +9146,9 @@
             "termin_surowy": "W1 1 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,28 XII"
+            "termin_surowy": "W1 1 22-23,28 XII"
         },
         {
             "model": "EN57AKM",
@@ -9598,9 +9183,14 @@
             "termin_surowy": "W1 1 15-21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-28 XII"
+            "termin_surowy": "W1 1 22-24,27-28 XII"
+        },
+        {
+            "model": "EN57AKM",
+            "jednostki": "1",
+            "termin_surowy": "W1 2 25-26 XII"
         },
         {
             "model": "EN57AKM",
@@ -9784,17 +9374,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -9819,14 +9399,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -9993,14 +9573,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -10035,19 +9615,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 25-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -10192,14 +9767,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -10253,17 +9828,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -10285,12 +9850,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -10378,17 +9938,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -10432,17 +9982,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -10464,17 +10004,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -10678,12 +10208,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -10725,12 +10250,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -10789,12 +10309,12 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "22-26,28 XII"
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 27 XII"
+            "termin_surowy": "WKM 2 25-27 XII"
         },
         {
             "model": "EN76",
@@ -10836,12 +10356,12 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "22-26,28 XII"
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 27 XII"
+            "termin_surowy": "WKM 2 25-27 XII"
         },
         {
             "model": "EN76",
@@ -11142,12 +10662,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -11169,12 +10684,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -11284,17 +10794,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -11316,17 +10816,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -11353,17 +10843,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -11405,17 +10885,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -11457,12 +10927,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -11504,12 +10969,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -11639,17 +11099,12 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "26 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
@@ -11751,13 +11206,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -11793,13 +11248,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -12027,13 +11482,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -12069,13 +11524,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -12421,13 +11876,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
@@ -12463,13 +11918,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
@@ -12697,13 +12152,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "27 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "27 XII"
         },
         {
             "model": "ER160",
@@ -12739,13 +12194,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "27 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "27 XII"
         },
         {
             "model": "ER160",
@@ -12933,13 +12388,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -12975,13 +12430,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -13017,13 +12472,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -13059,13 +12514,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -13199,13 +12654,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-28 XII (B)"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
@@ -13241,13 +12696,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-28 XII (B)"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
@@ -13653,12 +13108,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25,27-28\nXII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "26 XII"
+            "termin_surowy": "22-23,25-28 XII"
         },
         {
             "model": "ER160",
@@ -14041,13 +13491,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,26,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25,27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
@@ -14083,13 +13533,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,26,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25,27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
@@ -14627,17 +14077,7 @@
         {
             "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "W1 2 22-23,26-28 XII"
-        },
-        {
-            "model": "EN57AKM",
-            "jednostki": "1",
-            "termin_surowy": "W1 2 24 XII"
-        },
-        {
-            "model": "EN57AKM",
-            "jednostki": "1",
-            "termin_surowy": "W1 2 25 XII"
+            "termin_surowy": "W1 2 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -14659,17 +14099,7 @@
         {
             "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "W1 2 22-23,26-28 XII"
-        },
-        {
-            "model": "EN57AKM",
-            "jednostki": "1",
-            "termin_surowy": "W1 2 24 XII"
-        },
-        {
-            "model": "EN57AKM",
-            "jednostki": "1",
-            "termin_surowy": "W1 2 25 XII"
+            "termin_surowy": "W1 2 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -14740,12 +14170,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -14988,12 +14413,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -15015,12 +14435,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -15315,17 +14730,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "26 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
@@ -15367,17 +14772,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "26 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
@@ -16053,12 +15448,12 @@
         {
             "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "W1 2 22-28 XII (B)"
+            "termin_surowy": "W1 2 22-23,27-28 XII"
         },
         {
             "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "W1 1 26 XII"
+            "termin_surowy": "W1 1 24-26 XII"
         },
         {
             "model": "EN57AKM",
@@ -16357,19 +15752,14 @@
             "termin_surowy": ", P, BS 1, 3, 1 15-19,21 XII"
         },
         {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 1 25-27 XII"
+        },
+        {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
             "termin_surowy": ", P, BS 1, 3, 1 22-24,28 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 26-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 25 XII"
         },
         {
             "model": "EN57AL",
@@ -17174,12 +16564,12 @@
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-25,28 XII"
+            "termin_surowy": "WKM 1 22-23,28 XII"
         },
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 26-27 XII"
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -17826,7 +17216,7 @@
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,28 XII"
+            "termin_surowy": "WKM 1 22-23,26-28 XII"
         },
         {
             "model": "EN57AL",
@@ -18309,19 +17699,14 @@
             "termin_surowy": ", P, PS 1, 4, 1 15-21 XII (B)"
         },
         {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 1 24-26 XII"
+        },
+        {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
             "termin_surowy": ", P, PS 1, 4, 1 22-23,27-28 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 24,26 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 25 XII"
         },
         {
             "model": "EN57AL",
@@ -18463,12 +17848,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -18495,12 +17875,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -18527,12 +17902,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -18554,12 +17924,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -18628,14 +17993,14 @@
             "termin_surowy": "W1 1 15-18 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23 XII"
+            "termin_surowy": "W1 2 28 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 28 XII"
+            "termin_surowy": "W1 1 22-23 XII"
         },
         {
             "model": "EN57AKM",
@@ -18714,14 +18079,9 @@
             "termin_surowy": "W1 1 20 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 26-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 25 XII"
+            "termin_surowy": "W1 1 25-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -18773,19 +18133,19 @@
             "termin_surowy": "20 XII"
         },
         {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
+        },
+        {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 24,26 XII"
+            "termin_surowy": "KM 2 24 XII"
         },
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "25,27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,28 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER75",
@@ -18840,19 +18200,19 @@
             "termin_surowy": "20 XII"
         },
         {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
+        },
+        {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 24,26 XII"
+            "termin_surowy": "KM 2 24 XII"
         },
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "25,27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,28 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER75",
@@ -18902,14 +18262,14 @@
             "termin_surowy": "W1 1 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 24-27 XII"
+            "termin_surowy": "W1 1 24-27 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,28 XII"
+            "termin_surowy": "W1 1 22-23,28 XII"
         },
         {
             "model": "EN57AKM",
@@ -18966,17 +18326,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -19055,14 +18405,19 @@
             "termin_surowy": "W1 1 19-20 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,28 XII"
+            "termin_surowy": "W1 2 28 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 24-27 XII"
+            "termin_surowy": "W1 1 22-23 XII"
+        },
+        {
+            "model": "EN57AKM",
+            "jednostki": "1",
+            "termin_surowy": "W1 1 24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -19127,14 +18482,14 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER75",
@@ -19174,14 +18529,14 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER75",
@@ -19223,12 +18578,12 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -19265,12 +18620,12 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -19349,24 +18704,19 @@
             "termin_surowy": ", P, B, BS 1, 3, 2, 1 19-20 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,25,28 XII"
+            "termin_surowy": "W1 1 22-23,25,28 XII"
+        },
+        {
+            "model": "EN57AKM",
+            "jednostki": "1",
+            "termin_surowy": "W1 1 26 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
-            "termin_surowy": ", P, B, BS 1, 3, 2, 1 24 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 26 XII"
-        },
-        {
-            "model": "Wagony Piętrowe (Push-Pull)",
-            "jednostki": "1",
-            "termin_surowy": ", P, B, BS 1, 3, 2, 1 27 XII"
+            "termin_surowy": ", P, B, BS 1, 3, 2, 1 24,27 XII"
         },
         {
             "model": "EN57AKM",
@@ -19431,14 +18781,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -19473,14 +18823,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -19674,9 +19024,9 @@
             "termin_surowy": "W1 1 15-21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-28 XII"
+            "termin_surowy": "W1 1 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -19856,14 +19206,9 @@
             "termin_surowy": ", P, B, BS 1, 3, 2, 1 19-20 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 25-26 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,28 XII"
+            "termin_surowy": "W1 1 22-23,25-26,28\nXII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
@@ -19930,12 +19275,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -19957,12 +19297,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -20070,9 +19405,9 @@
             "termin_surowy": "W1 1 15-21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-28 XII"
+            "termin_surowy": "W1 1 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -20124,17 +19459,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -20156,17 +19481,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -20235,9 +19550,14 @@
             "termin_surowy": "W1 1 15-18 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23,28 XII"
+            "termin_surowy": "W1 2 28 XII"
+        },
+        {
+            "model": "EN57AKM",
+            "jednostki": "1",
+            "termin_surowy": "W1 1 22-23 XII"
         },
         {
             "model": "EN57AKM",
@@ -20277,9 +19597,24 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "24 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "25 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "26-27 XII"
+        },
+        {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "22-28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER75",
@@ -20304,9 +19639,24 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "24 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "25 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "26-27 XII"
+        },
+        {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "22-28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER75",
@@ -20370,9 +19720,9 @@
             "termin_surowy": "W1 1 15-21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-28 XII"
+            "termin_surowy": "W1 1 22-28 XII"
         },
         {
             "model": "EN57AKM",
@@ -20454,14 +19804,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -20528,14 +19878,9 @@
             "termin_surowy": "W1 1 15-18 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 28 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 22-23 XII"
+            "termin_surowy": "W1 1 22-23,28 XII"
         },
         {
             "model": "EN57AKM",
@@ -20722,14 +20067,14 @@
             "termin_surowy": "W1 2 18 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22,24,26-28 XII"
+            "termin_surowy": "W1 1 22,24,27-28 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 23,25 XII"
+            "termin_surowy": "W1 2 23,25-26 XII"
         },
         {
             "model": "EN57AKM",
@@ -20784,14 +20129,14 @@
             "termin_surowy": "W1 2 18 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22,24,26-28 XII"
+            "termin_surowy": "W1 1 22,24,27-28 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 23,25 XII"
+            "termin_surowy": "W1 2 23,25-26 XII"
         },
         {
             "model": "EN57AKM",
@@ -21760,17 +21105,7 @@
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 26-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 25 XII"
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -21832,24 +21167,14 @@
             "termin_surowy": ", P, PS 1, 4, 1 15-21 XII (B)"
         },
         {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 1 24-26 XII"
+        },
+        {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
             "termin_surowy": ", P, PS 1, 4, 1 22-23,27-28 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 26 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 25 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 1 24 XII"
         },
         {
             "model": "EN57AL",
@@ -21906,14 +21231,14 @@
             "termin_surowy": ", P, BS 1, 3, 1 20 XII"
         },
         {
-            "model": "Wagony Piętrowe (Push-Pull)",
-            "jednostki": "1",
-            "termin_surowy": ", P, BS 1, 3, 1 27 XII"
-        },
-        {
             "model": "EN57AL",
             "jednostki": "1",
             "termin_surowy": "WKM 1 22-26,28 XII"
+        },
+        {
+            "model": "Wagony Piętrowe (Push-Pull)",
+            "jednostki": "1",
+            "termin_surowy": ", P, BS 1, 3, 1 27 XII"
         },
         {
             "model": "EN57AL",
@@ -22398,14 +21723,14 @@
             "termin_surowy": "KM 2 15-18,21 XII"
         },
         {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "45WE",
+            "jednostki": "1",
+            "termin_surowy": "KM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -22440,14 +21765,14 @@
             "termin_surowy": "KM 2 15-18,21 XII"
         },
         {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "45WE",
+            "jednostki": "1",
+            "termin_surowy": "KM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -22827,12 +22152,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -22854,12 +22174,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -22928,14 +22243,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -22970,14 +22285,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -23209,12 +22524,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -23236,12 +22546,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -23307,12 +22612,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -23334,12 +22634,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -23625,17 +22920,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -23833,12 +23118,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -23860,12 +23140,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -23975,17 +23250,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 26-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 24 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 25 XII"
+            "termin_surowy": "KM 2 24-27 XII"
         },
         {
             "model": "45WE",
@@ -24007,17 +23272,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 26-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 24 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 25 XII"
+            "termin_surowy": "KM 2 24-27 XII"
         },
         {
             "model": "45WE",
@@ -24218,14 +23473,14 @@
             "termin_surowy": "W1 2 15-18,21 XII"
         },
         {
-            "model": "EN57AKM",
-            "jednostki": "1",
-            "termin_surowy": "W1 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AKM",
+            "jednostki": "1",
+            "termin_surowy": "W1 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -24260,14 +23515,14 @@
             "termin_surowy": "W1 2 15-18,21 XII"
         },
         {
-            "model": "EN57AKM",
-            "jednostki": "1",
-            "termin_surowy": "W1 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AKM",
+            "jednostki": "1",
+            "termin_surowy": "W1 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -24299,17 +23554,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -24331,17 +23576,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -24451,12 +23686,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -24478,12 +23708,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -24637,12 +23862,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -24664,12 +23884,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -24696,12 +23911,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 24,26-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 25 XII"
+            "termin_surowy": "KM 2 24-27 XII"
         },
         {
             "model": "ER75",
@@ -24743,12 +23953,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 24,26-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 25 XII"
+            "termin_surowy": "KM 2 24-27 XII"
         },
         {
             "model": "ER75",
@@ -24788,14 +23993,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -24830,14 +24035,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -24913,12 +24118,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -25028,12 +24228,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -25102,24 +24297,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
+            "model": "ER160",
+            "jednostki": "1",
+            "termin_surowy": "24-27 XII"
+        },
+        {
             "model": "EN57AL",
             "jednostki": "1",
             "termin_surowy": "WKM 2 22-23,28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
         },
         {
             "model": "EN57AL",
@@ -25328,12 +24513,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -25399,12 +24579,12 @@
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-25,28 XII"
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 1 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -25458,17 +24638,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -25620,12 +24790,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -25672,14 +24837,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -25771,14 +24936,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -25813,14 +24978,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -25874,17 +25039,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -26038,12 +25193,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 25-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 24 XII"
+            "termin_surowy": "KM 2 24-27 XII"
         },
         {
             "model": "45WE",
@@ -26065,12 +25215,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 25-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 24 XII"
+            "termin_surowy": "KM 2 24-27 XII"
         },
         {
             "model": "45WE",
@@ -26114,17 +25259,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -26232,17 +25367,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -26296,12 +25421,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -26421,17 +25541,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -26544,12 +25654,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -26593,17 +25698,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -26625,12 +25720,7 @@
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 24,26-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 25 XII"
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -26819,12 +25909,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-24,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -27320,12 +26405,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -27367,12 +26447,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -28323,7 +27398,12 @@
         {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
-            "termin_surowy": ", P, B, BS 1, 3, 2, 1 22-23,27-28 XII"
+            "termin_surowy": ", P, B, BS 1, 3, 2, 1 22-23,28 XII"
+        },
+        {
+            "model": "Wagony Piętrowe (Push-Pull)",
+            "jednostki": "1",
+            "termin_surowy": ", P, B, BS 1, 3, 2, 1 27 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
@@ -28628,12 +27708,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 1 24,26-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 1 25 XII"
+            "termin_surowy": "KM 1 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -28675,12 +27750,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 1 24,26-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 1 25 XII"
+            "termin_surowy": "KM 1 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -29727,13 +28797,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
@@ -29769,13 +28839,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-23,27-28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24-26 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "ER160",
@@ -30385,17 +29455,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -30437,17 +29497,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -31025,17 +30075,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -31104,14 +30144,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -31187,17 +30227,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -31439,17 +30469,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -31515,12 +30535,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -31586,17 +30601,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -31643,14 +30648,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -31707,14 +30712,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -31771,24 +30776,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 26-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 25 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -31842,17 +30837,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -31943,14 +30928,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "EN57AL",
@@ -32048,17 +31033,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -32149,14 +31124,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -32235,14 +31210,14 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -32384,17 +31359,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -32460,12 +31425,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -32553,17 +31513,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -32629,12 +31579,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -32793,17 +31738,12 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -32923,17 +31863,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -32977,17 +31907,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -33031,12 +31951,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -33080,12 +31995,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,25-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -33107,17 +32017,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -33391,17 +32291,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -33423,17 +32313,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -33854,14 +32734,14 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "ER160",
@@ -33896,14 +32776,14 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24-27 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "ER160",
@@ -33940,12 +32820,7 @@
         {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
-            "termin_surowy": ", BS, B 1, 1, 4 24 XII"
-        },
-        {
-            "model": "Wagony Piętrowe (Push-Pull)",
-            "jednostki": "1",
-            "termin_surowy": ", BS, B 1, 1, 3 27 XII"
+            "termin_surowy": ", BS, B 1, 1, 3 24,27 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
@@ -33977,12 +32852,7 @@
         {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
-            "termin_surowy": ", BS, B 1, 1, 4 24 XII"
-        },
-        {
-            "model": "Wagony Piętrowe (Push-Pull)",
-            "jednostki": "1",
-            "termin_surowy": ", BS, B 1, 1, 3 27 XII"
+            "termin_surowy": ", BS, B 1, 1, 3 24,27 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
@@ -34097,17 +32967,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -34129,17 +32989,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -34293,17 +33143,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -34325,17 +33165,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -34357,12 +33187,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -34384,12 +33209,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -34411,7 +33231,12 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-28 XII"
+            "termin_surowy": "22-24,28 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -34433,7 +33258,12 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-28 XII"
+            "termin_surowy": "22-24,28 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
@@ -34543,12 +33373,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -34570,12 +33395,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -34646,12 +33466,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -34693,12 +33508,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -34740,17 +33550,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -34792,17 +33592,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -34969,17 +33759,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35001,17 +33781,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35127,12 +33897,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 25,27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 26 XII"
+            "termin_surowy": "KM 2 25-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -35194,12 +33959,7 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 25,27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 26 XII"
+            "termin_surowy": "KM 2 25-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -35339,12 +34099,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35366,12 +34121,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35489,12 +34239,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35536,12 +34281,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35661,12 +34401,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35688,12 +34423,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -35809,17 +34539,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -35861,17 +34581,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -36080,12 +34790,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "EN76",
@@ -36127,12 +34832,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "EN76",
@@ -36174,12 +34874,12 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -36216,12 +34916,12 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -36341,12 +35041,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -36368,12 +35063,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -36395,17 +35085,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -36427,17 +35107,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -36547,12 +35217,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -36574,12 +35239,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -36648,14 +35308,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -36690,14 +35350,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -36955,17 +35615,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -37007,17 +35657,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -37167,12 +35807,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "25,27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "26 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER75",
@@ -37234,12 +35869,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "25,27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "26 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER75",
@@ -37413,12 +36043,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -37440,12 +36065,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -37467,17 +36087,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -37499,17 +36109,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -37879,12 +36479,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -37906,12 +36501,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -38125,12 +36715,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -38172,12 +36757,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -38213,13 +36793,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -38255,13 +36835,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -38347,12 +36927,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -38394,12 +36969,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -38475,12 +37045,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -38502,12 +37067,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -39261,13 +37821,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "1",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "2",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -39303,13 +37863,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25-27 XII"
+            "jednostki": "1",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "22-24,28 XII"
+            "jednostki": "2",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -39341,12 +37901,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-24,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -39368,12 +37923,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "22-24,26-28 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER160",
@@ -39922,14 +38472,14 @@
             "termin_surowy": "W1 2 21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 26,28 XII"
+            "termin_surowy": "W1 2 25-26,28 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-25,27 XII"
+            "termin_surowy": "W1 1 22-24,27 XII"
         },
         {
             "model": "EN57AKM",
@@ -39984,14 +38534,14 @@
             "termin_surowy": "W1 2 21 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 26,28 XII"
+            "termin_surowy": "W1 2 25-26,28 XII"
         },
         {
-            "model": "EN57AL",
+            "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-25,27 XII"
+            "termin_surowy": "W1 1 22-24,27 XII"
         },
         {
             "model": "EN57AKM",
@@ -40048,12 +38598,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -40100,12 +38645,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -40425,17 +38965,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -40643,17 +39173,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -40680,17 +39200,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -40764,14 +39274,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -40806,14 +39316,14 @@
             "termin_surowy": "WKM 2 15-18,21 XII"
         },
         {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
@@ -41037,17 +39547,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -41089,17 +39589,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -41163,12 +39653,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "EN76",
@@ -41200,12 +39685,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -41259,17 +39739,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -41291,17 +39761,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -41326,19 +39786,14 @@
             "termin_surowy": "KM 2 19-20 XII"
         },
         {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 24,26-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 25 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "45WE",
+            "jednostki": "1",
+            "termin_surowy": "KM 2 24-27 XII"
         },
         {
             "model": "45WE",
@@ -41373,19 +39828,14 @@
             "termin_surowy": "KM 2 19-20 XII"
         },
         {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 24,26-27 XII"
-        },
-        {
-            "model": "45WE",
-            "jednostki": "1",
-            "termin_surowy": "KM 2 25 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "45WE",
+            "jednostki": "1",
+            "termin_surowy": "KM 2 24-27 XII"
         },
         {
             "model": "45WE",
@@ -41598,12 +40048,12 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 22-25,28 XII"
+            "termin_surowy": "KM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "45WE",
@@ -41640,12 +40090,12 @@
         {
             "model": "45WE",
             "jednostki": "1",
-            "termin_surowy": "KM 2 22-25,28 XII"
+            "termin_surowy": "KM 2 22-23,28 XII"
         },
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "45WE",
@@ -41680,19 +40130,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -41727,19 +40172,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -41840,12 +40280,12 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "22-28 XII (B)"
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 26 XII"
+            "termin_surowy": "WKM 2 24-26 XII"
         },
         {
             "model": "EN76",
@@ -41882,12 +40322,12 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "22-28 XII (B)"
+            "termin_surowy": "22-23,27-28 XII"
         },
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 26 XII"
+            "termin_surowy": "WKM 2 24-26 XII"
         },
         {
             "model": "EN76",
@@ -41922,19 +40362,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -41969,19 +40404,14 @@
             "termin_surowy": "19-20 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -42187,12 +40617,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER75",
@@ -42219,12 +40644,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -42305,12 +40725,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -42408,12 +40823,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -42619,12 +41029,12 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "26-27 XII"
         },
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "25 XII"
         },
         {
             "model": "ER160",
@@ -42674,14 +41084,14 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER75",
@@ -42716,14 +41126,14 @@
             "termin_surowy": "15-18,21 XII"
         },
         {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "22-25,28 XII"
-        },
-        {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
+        },
+        {
+            "model": "ER75",
+            "jednostki": "2",
+            "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER75",
@@ -42887,12 +41297,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -42914,12 +41319,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43034,12 +41434,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -43081,12 +41476,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -43226,12 +41616,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -43273,12 +41658,7 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -43315,17 +41695,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43347,17 +41717,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43379,12 +41739,7 @@
         {
             "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "W1 2 24,26-27 XII"
-        },
-        {
-            "model": "EN57AKM",
-            "jednostki": "1",
-            "termin_surowy": "W1 2 25 XII"
+            "termin_surowy": "W1 2 24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -43406,12 +41761,7 @@
         {
             "model": "EN57AKM",
             "jednostki": "1",
-            "termin_surowy": "W1 2 24,26-27 XII"
-        },
-        {
-            "model": "EN57AKM",
-            "jednostki": "1",
-            "termin_surowy": "W1 2 25 XII"
+            "termin_surowy": "W1 2 24-27 XII"
         },
         {
             "model": "EN57AKM",
@@ -43433,17 +41783,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43465,17 +41805,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43497,12 +41827,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43524,12 +41849,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43644,17 +41964,17 @@
         {
             "model": "ER160",
             "jednostki": "2",
+            "termin_surowy": "24 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
         },
         {
             "model": "ER160",
@@ -43711,17 +42031,17 @@
         {
             "model": "ER160",
             "jednostki": "2",
+            "termin_surowy": "24 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
             "termin_surowy": "22-23,28 XII"
         },
         {
             "model": "ER160",
             "jednostki": "2",
             "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
         },
         {
             "model": "ER160",
@@ -43773,17 +42093,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43810,17 +42120,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -43990,12 +42290,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -44037,12 +42332,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -44222,11 +42512,6 @@
             "model": "ER160",
             "jednostki": "1",
             "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
@@ -44466,13 +42751,13 @@
         },
         {
             "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "22-26,28 XII"
+            "jednostki": "1",
+            "termin_surowy": "25-27 XII"
         },
         {
             "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "27 XII"
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
         },
         {
             "model": "ER160",
@@ -44531,17 +42816,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -44737,17 +43012,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -44978,12 +43243,7 @@
         {
             "model": "ER160",
             "jednostki": "1",
-            "termin_surowy": "24,26 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "1",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-26 XII"
         },
         {
             "model": "ER160",
@@ -45961,17 +44221,7 @@
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 2 26-27 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 24 XII"
-        },
-        {
-            "model": "EN57AL",
-            "jednostki": "1",
-            "termin_surowy": "WKM 2 25 XII"
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -46317,12 +44567,12 @@
         {
             "model": "EN57AL",
             "jednostki": "1",
-            "termin_surowy": "WKM 1 22-25,28 XII"
+            "termin_surowy": "WKM 1 22-23,28 XII"
         },
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -46418,19 +44668,9 @@
             "termin_surowy": "WKM 2 19-20 XII"
         },
         {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "model": "EN57AL",
+            "jednostki": "1",
+            "termin_surowy": "WKM 2 24-27 XII"
         },
         {
             "model": "EN57AL",
@@ -46580,17 +44820,7 @@
         {
             "model": "EN76",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "EN76",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "EN76",
@@ -46723,12 +44953,7 @@
         {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
-            "termin_surowy": ", BS, B 1, 1, 4 24 XII"
-        },
-        {
-            "model": "Wagony Piętrowe (Push-Pull)",
-            "jednostki": "1",
-            "termin_surowy": ", BS, B 1, 1, 3 27 XII"
+            "termin_surowy": ", BS, B 1, 1, 3 24,27 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
@@ -46760,12 +44985,7 @@
         {
             "model": "Wagony Piętrowe (Push-Pull)",
             "jednostki": "1",
-            "termin_surowy": ", BS, B 1, 1, 4 24 XII"
-        },
-        {
-            "model": "Wagony Piętrowe (Push-Pull)",
-            "jednostki": "1",
-            "termin_surowy": ", BS, B 1, 1, 3 27 XII"
+            "termin_surowy": ", BS, B 1, 1, 3 24,27 XII"
         },
         {
             "model": "Wagony Piętrowe (Push-Pull)",
@@ -47374,17 +45594,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -47406,17 +45616,7 @@
         {
             "model": "ER160",
             "jednostki": "2",
-            "termin_surowy": "26-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
+            "termin_surowy": "24-27 XII"
         },
         {
             "model": "ER160",
@@ -47561,33 +45761,11 @@
             "termin_surowy": "WKM 2 5,7-8,11 I"
         }
     ],
-    "91553": [
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "25-27 XII"
-        },
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
-        }
-    ],
     "12732": [
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER75",
@@ -47599,22 +45777,24 @@
         {
             "model": "ER75",
             "jednostki": "2",
-            "termin_surowy": "22-23,26-28 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "25 XII"
-        },
-        {
-            "model": "ER75",
-            "jednostki": "2",
-            "termin_surowy": "24 XII"
+            "termin_surowy": "22-28 XII"
         },
         {
             "model": "ER75",
             "jednostki": "2",
             "termin_surowy": "5-11 I"
+        }
+    ],
+    "99551": [
+        {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "22-24,28 XII"
+        },
+        {
+            "model": "ER160",
+            "jednostki": "2",
+            "termin_surowy": "29 XII-1 I,4 I"
         }
     ],
     "19644": [
@@ -47632,13 +45812,6 @@
             "model": "EN57AL",
             "jednostki": "1",
             "termin_surowy": "WKM 1 5,7-8,11 I"
-        }
-    ],
-    "99551": [
-        {
-            "model": "ER160",
-            "jednostki": "2",
-            "termin_surowy": "29 XII-1 I,4 I"
         }
     ]
 }
